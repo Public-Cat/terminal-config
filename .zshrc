@@ -60,6 +60,8 @@ alias ls='ls --color'
 alias vim='nvim'
 alias tmux='tmux -u'
 
+eval "$(zoxide init --cmd cd zsh)"
+
 # Shell integrations
 if command -v fzf &>/dev/null; then
   if fzf --zsh &>/dev/null; then
