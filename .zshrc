@@ -55,10 +55,14 @@ zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
 zstyle ':completion:*' menu no
 zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
 
+# Path
+export PATH="$HOME/.local/bin:$PATH"
+
 # Aliases
 alias ls='ls --color'
 alias vim='nvim'
 alias tmux='tmux -u'
+eval "$(zoxide init zsh --cmd cd)"
 
 # Shell integrations
 if command -v fzf &>/dev/null; then
